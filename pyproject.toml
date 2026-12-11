@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intune-log-collector"
+version = "0.1.0"
+description = "Cross-platform CLI to collect and diagnose Microsoft Intune endpoint logs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Intune Log Collector"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+intune-log-bot = "intune_log_collector.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["intune_log_collector*"]

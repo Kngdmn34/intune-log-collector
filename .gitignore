@@ -1,0 +1,21 @@
+# Collected log bundles (may contain sensitive device/tenant data)
+intune-logs_*/
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
